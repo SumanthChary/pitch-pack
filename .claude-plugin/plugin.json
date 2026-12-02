@@ -1,0 +1,23 @@
+{
+  "name": "pitch-pack",
+  "version": "1.0.0",
+  "description": "Turns any local business into a ready-to-send freelance pitch: website + Google profile audit, 3 evidence-backed problems, WhatsApp/email/DM/call scripts, follow-ups, objections, pricing and a demo-site prompt.",
+  "author": {
+    "name": "Sumanth Chary",
+    "email": "hello@sumanthdev.me",
+    "url": "https://github.com/SumanthChary"
+  },
+  "homepage": "https://github.com/SumanthChary/pitch-pack",
+  "repository": "https://github.com/SumanthChary/pitch-pack",
+  "license": "MIT",
+  "keywords": [
+    "freelance",
+    "cold-outreach",
+    "sales",
+    "local-business",
+    "agency",
+    "website-audit",
+    "lead-generation",
+    "skills"
+  ]
+}
